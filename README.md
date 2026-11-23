@@ -10,6 +10,4 @@
 1. 💪 Opened PR [#207](https://github.com/Alexwijn/SAT/pull/207) in [Alexwijn/SAT](https://github.com/Alexwijn/SAT)
 2. ❗ Opened issue [#206](https://github.com/Alexwijn/SAT/issues/206) in [Alexwijn/SAT](https://github.com/Alexwijn/SAT)
 3. ℹ️ Labeled issue [#206](https://github.com/Alexwijn/SAT/issues/206) in [Alexwijn/SAT](https://github.com/Alexwijn/SAT)
-4. 🎉 Merged PR [#71](https://github.com/TurnrDev/nixfiles/pull/71) in [TurnrDev/nixfiles](https://github.com/TurnrDev/nixfiles)
-5. 💪 Opened PR [#71](https://github.com/TurnrDev/nixfiles/pull/71) in [TurnrDev/nixfiles](https://github.com/TurnrDev/nixfiles)
 <!--END_SECTION:activity-->
