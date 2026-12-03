@@ -7,14 +7,14 @@
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 📝 Committed to the-branch-to-rule-them-all in [TurnrDev/TurnrDev](https://github.com/TurnrDev/TurnrDev/commit/9eba07988916c4bc07347a054c7f760ec018c35e)
-2. 📝 Committed to the-branch-to-rule-them-all in [TurnrDev/TurnrDev](https://github.com/TurnrDev/TurnrDev/commit/025c2bd813a68239b218a5e2776c9832eb6e2cc4)
-3. 📝 Committed to the-branch-to-rule-them-all in [TurnrDev/TurnrDev](https://github.com/TurnrDev/TurnrDev/commit/455104b7260cd24d3ac92f589605bfd07499886f)
-4. 🗣 Commented on issue #155 in [TheDanniCraft/activity-log](https://github.com/TheDanniCraft/activity-log/issues/155#issuecomment-7326313059)
-5. 🏷️ Added a label to issue #155 in [TheDanniCraft/activity-log](https://github.com/TheDanniCraft/activity-log/issues/155)
-6. 🆕 Opened issue #155 in [TheDanniCraft/activity-log](https://github.com/TheDanniCraft/activity-log/issues/155)
-7. 👤 Assigned issue #155 in [TheDanniCraft/activity-log](https://github.com/TheDanniCraft/activity-log/issues/155)
-8. 📝 Committed to main in [TurnrDev/toril-drippy-chin](https://github.com/TurnrDev/toril-drippy-chin/commit/939cf9e6cef627c995fa9b1c1d7698979f569b11)
-9. 📝 Committed to main in [TurnrDev/toril-drippy-chin](https://github.com/TurnrDev/toril-drippy-chin/commit/22879422dd584b92135291177fdf4c1d899a6d7f)
-10. 📝 Committed to main in [TurnrDev/Hoard](https://github.com/TurnrDev/Hoard/commit/49b9f41f0b89913708c1ebc28521bc892c773acb)
+1. 📝 Committed to the-branch-to-rule-them-all in [TurnrDev/TurnrDev](https://github.com/TurnrDev/TurnrDev/commit/e4f70b966ef90a60033e5a5616fe3fe2ff930a45)
+2. 📝 Committed to the-branch-to-rule-them-all in [TurnrDev/TurnrDev](https://github.com/TurnrDev/TurnrDev/commit/9eba07988916c4bc07347a054c7f760ec018c35e)
+3. 📝 Committed to the-branch-to-rule-them-all in [TurnrDev/TurnrDev](https://github.com/TurnrDev/TurnrDev/commit/025c2bd813a68239b218a5e2776c9832eb6e2cc4)
+4. 📝 Committed to the-branch-to-rule-them-all in [TurnrDev/TurnrDev](https://github.com/TurnrDev/TurnrDev/commit/455104b7260cd24d3ac92f589605bfd07499886f)
+5. 🗣 Commented on issue #155 in [TheDanniCraft/activity-log](https://github.com/TheDanniCraft/activity-log/issues/155#issuecomment-7326313059)
+6. 🏷️ Added a label to issue #155 in [TheDanniCraft/activity-log](https://github.com/TheDanniCraft/activity-log/issues/155)
+7. 🆕 Opened issue #155 in [TheDanniCraft/activity-log](https://github.com/TheDanniCraft/activity-log/issues/155)
+8. 👤 Assigned issue #155 in [TheDanniCraft/activity-log](https://github.com/TheDanniCraft/activity-log/issues/155)
+9. 📝 Committed to main in [TurnrDev/toril-drippy-chin](https://github.com/TurnrDev/toril-drippy-chin/commit/939cf9e6cef627c995fa9b1c1d7698979f569b11)
+10. 📝 Committed to main in [TurnrDev/toril-drippy-chin](https://github.com/TurnrDev/toril-drippy-chin/commit/22879422dd584b92135291177fdf4c1d899a6d7f)
 <!--END_SECTION:activity-->
