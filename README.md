@@ -52,6 +52,4 @@ I previously created [TrainerDex](https://github.com/TrainerDex), a project whic
 3. 🆕 Opened issue #33 in [TurnrDev/Hoard](https://github.com/TurnrDev/Hoard/issues/33)
 4. 🗣 Commented on issue #122 in [saivert/pwvucontrol](https://github.com/saivert/pwvucontrol/issues/122#issuecomment-7587075462)
 5. 📝 Committed to the-branch-to-rule-them-all in [TurnrDev/TurnrDev](https://github.com/TurnrDev/TurnrDev/commit/e4f70b966ef90a60033e5a5616fe3fe2ff930a45)
-6. 📝 Committed to the-branch-to-rule-them-all in [TurnrDev/TurnrDev](https://github.com/TurnrDev/TurnrDev/commit/9eba07988916c4bc07347a054c7f760ec018c35e)
-7. 📝 Committed to the-branch-to-rule-them-all in [TurnrDev/TurnrDev](https://github.com/TurnrDev/TurnrDev/commit/025c2bd813a68239b218a5e2776c9832eb6e2cc4)
 <!--END_SECTION:activity-->
