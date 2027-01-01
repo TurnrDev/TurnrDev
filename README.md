@@ -54,7 +54,4 @@ I previously created [TrainerDex](https://github.com/TrainerDex), a project whic
 5. 📝 Committed to the-branch-to-rule-them-all in [TurnrDev/TurnrDev](https://github.com/TurnrDev/TurnrDev/commit/e4f70b966ef90a60033e5a5616fe3fe2ff930a45)
 6. 📝 Committed to the-branch-to-rule-them-all in [TurnrDev/TurnrDev](https://github.com/TurnrDev/TurnrDev/commit/9eba07988916c4bc07347a054c7f760ec018c35e)
 7. 📝 Committed to the-branch-to-rule-them-all in [TurnrDev/TurnrDev](https://github.com/TurnrDev/TurnrDev/commit/025c2bd813a68239b218a5e2776c9832eb6e2cc4)
-8. 📝 Committed to the-branch-to-rule-them-all in [TurnrDev/TurnrDev](https://github.com/TurnrDev/TurnrDev/commit/455104b7260cd24d3ac92f589605bfd07499886f)
-9. 🗣 Commented on issue #155 in [TheDanniCraft/activity-log](https://github.com/TheDanniCraft/activity-log/issues/155#issuecomment-7326313059)
-10. 🏷️ Added a label to issue #155 in [TheDanniCraft/activity-log](https://github.com/TheDanniCraft/activity-log/issues/155)
 <!--END_SECTION:activity-->
